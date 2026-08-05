@@ -1,0 +1,40 @@
+---
+title: "analise-preco-imoveis"
+---
+
+- Quais características dos imóveis podem estar associadas ao preço de venda?
+E quão bem um modelo estatístico consegue explicar essa variação?
+
+- A base de dados escolhida para verificar este problema é a Ames Housing. É uma 
+base comumente usada para austar modelos de regressão, apresenta 2900 observações,
+com cerca de 80 variáveis categóricas e numéricas e por isso é ótima para EDA, re-
+gressão e seleção de variáveis.
+
+- Dessa forma, depois de escolher a base de dados para o problema, a sequência que 
+será seguida consiste em:
+
+1. Definir o problema
+
+2. Conhecer a base
+
+3. Importar os dados
+
+4. Explorar os dados
+
+5. Limpar os dados
+
+6. Formular hipóteses
+
+7. Construir o modelo
+
+8. Diagnosticar o modelo
+
+9. Validar o modelo
+
+10. Comunicar os resultados
+
+```{r}
+
+
+```
+
